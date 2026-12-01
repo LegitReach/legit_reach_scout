@@ -1,0 +1,1566 @@
+{
+  "window": {
+    "from": "2026-10-30",
+    "to": "2026-11-29"
+  },
+  "kpi": {
+    "people": 346,
+    "newPeople": 346,
+    "conversations": 407,
+    "customerMessages": 710,
+    "helpedPct": 62,
+    "stalledPct": 22,
+    "turnedAwayPct": 14,
+    "returningPct": 8
+  },
+  "recent": {
+    "since": "2026-11-25",
+    "conversations": 18,
+    "people": 16,
+    "newPeople": 10,
+    "helpedPct": 50,
+    "helpedBefore": 62,
+    "stalledPct": 22,
+    "stalledBefore": 22,
+    "awayPct": 28,
+    "awayBefore": 14
+  },
+  "types": [
+    {
+      "type": "News",
+      "conversations": 94,
+      "share": 23,
+      "helpedPct": 99
+    },
+    {
+      "type": "Govt schemes",
+      "conversations": 84,
+      "share": 21,
+      "helpedPct": 13
+    },
+    {
+      "type": "Gold & prices",
+      "conversations": 56,
+      "share": 14,
+      "helpedPct": 98
+    },
+    {
+      "type": "Web search & questions",
+      "conversations": 56,
+      "share": 14,
+      "helpedPct": 50
+    },
+    {
+      "type": "Voice / photo / video",
+      "conversations": 29,
+      "share": 7,
+      "helpedPct": 0
+    },
+    {
+      "type": "Find suppliers",
+      "conversations": 22,
+      "share": 5,
+      "helpedPct": 100
+    },
+    {
+      "type": "About LegitBot",
+      "conversations": 20,
+      "share": 5,
+      "helpedPct": 100
+    },
+    {
+      "type": "Reminders",
+      "conversations": 15,
+      "share": 4,
+      "helpedPct": 100
+    },
+    {
+      "type": "Unclear",
+      "conversations": 11,
+      "share": 3,
+      "helpedPct": 55
+    },
+    {
+      "type": "Greeting only",
+      "conversations": 9,
+      "share": 2,
+      "helpedPct": 11
+    },
+    {
+      "type": "Other language",
+      "conversations": 5,
+      "share": 1,
+      "helpedPct": 0
+    },
+    {
+      "type": "Small talk",
+      "conversations": 3,
+      "share": 1,
+      "helpedPct": 33
+    },
+    {
+      "type": "Pause / resume",
+      "conversations": 3,
+      "share": 1,
+      "helpedPct": 0
+    }
+  ],
+  "entries": [
+    {
+      "entry": "Typed their own",
+      "conversations": 117,
+      "wentOnPct": 40,
+      "helpedPct": 38
+    },
+    {
+      "entry": "Ad: Gold price today",
+      "conversations": 55,
+      "wentOnPct": 18,
+      "helpedPct": 98
+    },
+    {
+      "entry": "Ad: Schemes for my business",
+      "conversations": 54,
+      "wentOnPct": 20,
+      "helpedPct": 6
+    },
+    {
+      "entry": "Ad: AI jobs news at 6pm",
+      "conversations": 46,
+      "wentOnPct": 37,
+      "helpedPct": 98
+    },
+    {
+      "entry": "Ad: Top 5 news in India",
+      "conversations": 22,
+      "wentOnPct": 0,
+      "helpedPct": 100
+    },
+    {
+      "entry": "Ad: Find suppliers",
+      "conversations": 21,
+      "wentOnPct": 10,
+      "helpedPct": 100
+    },
+    {
+      "entry": "Ad: Hi! My business is:",
+      "conversations": 20,
+      "wentOnPct": 40,
+      "helpedPct": 20
+    },
+    {
+      "entry": "Ad: other Hi! starters",
+      "conversations": 19,
+      "wentOnPct": 16,
+      "helpedPct": 100
+    },
+    {
+      "entry": "Ad: Who created you?",
+      "conversations": 19,
+      "wentOnPct": 16,
+      "helpedPct": 100
+    },
+    {
+      "entry": "Ad: India news at 7am",
+      "conversations": 14,
+      "wentOnPct": 0,
+      "helpedPct": 100
+    },
+    {
+      "entry": "Ad: Search",
+      "conversations": 12,
+      "wentOnPct": 58,
+      "helpedPct": 0
+    },
+    {
+      "entry": "Ad: Best phone under ₹20,000",
+      "conversations": 5,
+      "wentOnPct": 0,
+      "helpedPct": 100
+    },
+    {
+      "entry": "Reply to a bot message",
+      "conversations": 3,
+      "wentOnPct": 0,
+      "helpedPct": 67
+    }
+  ],
+  "funnels": [
+    {
+      "flow": "Govt schemes",
+      "step": 1,
+      "label": "Started a schemes conversation",
+      "n": 84
+    },
+    {
+      "flow": "Govt schemes",
+      "step": 2,
+      "label": "Bot asked about the business",
+      "n": 76
+    },
+    {
+      "flow": "Govt schemes",
+      "step": 3,
+      "label": "Described their business in text",
+      "n": 16
+    },
+    {
+      "flow": "Govt schemes",
+      "step": 4,
+      "label": "Got a named scheme",
+      "n": 1
+    },
+    {
+      "flow": "Govt schemes",
+      "step": 5,
+      "label": "Opened a scheme link",
+      "n": 0
+    },
+    {
+      "flow": "Daily news",
+      "step": 1,
+      "label": "Asked for daily news",
+      "n": 63
+    },
+    {
+      "flow": "Daily news",
+      "step": 2,
+      "label": "Subscribed",
+      "n": 63
+    },
+    {
+      "flow": "Daily news",
+      "step": 3,
+      "label": "Received a news message",
+      "n": 59
+    },
+    {
+      "flow": "Daily news",
+      "step": 4,
+      "label": "Read at least one",
+      "n": 46
+    },
+    {
+      "flow": "Check-ins",
+      "step": 1,
+      "label": "Check-in sent",
+      "n": 118
+    },
+    {
+      "flow": "Check-ins",
+      "step": 2,
+      "label": "Customer wrote back within a day",
+      "n": 4
+    }
+  ],
+  "daily": [
+    {
+      "day": "2026-10-30",
+      "customerMessages": 107,
+      "activePeople": 48,
+      "newPeople": 44,
+      "helped": 65,
+      "stalled": 17,
+      "refused": 20,
+      "other": 5
+    },
+    {
+      "day": "2026-10-31",
+      "customerMessages": 63,
+      "activePeople": 47,
+      "newPeople": 45,
+      "helped": 49,
+      "stalled": 7,
+      "refused": 5,
+      "other": 2
+    },
+    {
+      "day": "2026-11-01",
+      "customerMessages": 12,
+      "activePeople": 10,
+      "newPeople": 2,
+      "helped": 7,
+      "stalled": 0,
+      "refused": 4,
+      "other": 1
+    },
+    {
+      "day": "2026-11-02",
+      "customerMessages": 26,
+      "activePeople": 7,
+      "newPeople": 3,
+      "helped": 10,
+      "stalled": 6,
+      "refused": 6,
+      "other": 4
+    },
+    {
+      "day": "2026-11-03",
+      "customerMessages": 9,
+      "activePeople": 2,
+      "newPeople": 0,
+      "helped": 4,
+      "stalled": 3,
+      "refused": 1,
+      "other": 1
+    },
+    {
+      "day": "2026-11-04",
+      "customerMessages": 10,
+      "activePeople": 3,
+      "newPeople": 1,
+      "helped": 7,
+      "stalled": 2,
+      "refused": 0,
+      "other": 1
+    },
+    {
+      "day": "2026-11-05",
+      "customerMessages": 4,
+      "activePeople": 4,
+      "newPeople": 1,
+      "helped": 1,
+      "stalled": 0,
+      "refused": 1,
+      "other": 2
+    },
+    {
+      "day": "2026-11-06",
+      "customerMessages": 2,
+      "activePeople": 2,
+      "newPeople": 1,
+      "helped": 1,
+      "stalled": 0,
+      "refused": 1,
+      "other": 0
+    },
+    {
+      "day": "2026-11-08",
+      "customerMessages": 3,
+      "activePeople": 3,
+      "newPeople": 0,
+      "helped": 1,
+      "stalled": 0,
+      "refused": 2,
+      "other": 0
+    },
+    {
+      "day": "2026-11-10",
+      "customerMessages": 3,
+      "activePeople": 3,
+      "newPeople": 1,
+      "helped": 1,
+      "stalled": 0,
+      "refused": 1,
+      "other": 1
+    },
+    {
+      "day": "2026-11-11",
+      "customerMessages": 2,
+      "activePeople": 2,
+      "newPeople": 0,
+      "helped": 1,
+      "stalled": 0,
+      "refused": 0,
+      "other": 1
+    },
+    {
+      "day": "2026-11-12",
+      "customerMessages": 2,
+      "activePeople": 1,
+      "newPeople": 1,
+      "helped": 0,
+      "stalled": 0,
+      "refused": 1,
+      "other": 1
+    },
+    {
+      "day": "2026-11-13",
+      "customerMessages": 4,
+      "activePeople": 1,
+      "newPeople": 0,
+      "helped": 1,
+      "stalled": 0,
+      "refused": 3,
+      "other": 0
+    },
+    {
+      "day": "2026-11-14",
+      "customerMessages": 3,
+      "activePeople": 1,
+      "newPeople": 0,
+      "helped": 2,
+      "stalled": 1,
+      "refused": 0,
+      "other": 0
+    },
+    {
+      "day": "2026-11-15",
+      "customerMessages": 3,
+      "activePeople": 2,
+      "newPeople": 1,
+      "helped": 2,
+      "stalled": 1,
+      "refused": 0,
+      "other": 0
+    },
+    {
+      "day": "2026-11-16",
+      "customerMessages": 7,
+      "activePeople": 4,
+      "newPeople": 1,
+      "helped": 3,
+      "stalled": 2,
+      "refused": 2,
+      "other": 0
+    },
+    {
+      "day": "2026-11-17",
+      "customerMessages": 7,
+      "activePeople": 6,
+      "newPeople": 2,
+      "helped": 1,
+      "stalled": 2,
+      "refused": 3,
+      "other": 1
+    },
+    {
+      "day": "2026-11-18",
+      "customerMessages": 1,
+      "activePeople": 1,
+      "newPeople": 0,
+      "helped": 1,
+      "stalled": 0,
+      "refused": 0,
+      "other": 0
+    },
+    {
+      "day": "2026-11-19",
+      "customerMessages": 1,
+      "activePeople": 1,
+      "newPeople": 0,
+      "helped": 1,
+      "stalled": 0,
+      "refused": 0,
+      "other": 0
+    },
+    {
+      "day": "2026-11-20",
+      "customerMessages": 6,
+      "activePeople": 5,
+      "newPeople": 1,
+      "helped": 0,
+      "stalled": 3,
+      "refused": 3,
+      "other": 0
+    },
+    {
+      "day": "2026-11-21",
+      "customerMessages": 121,
+      "activePeople": 68,
+      "newPeople": 68,
+      "helped": 58,
+      "stalled": 40,
+      "refused": 16,
+      "other": 7
+    },
+    {
+      "day": "2026-11-22",
+      "customerMessages": 145,
+      "activePeople": 102,
+      "newPeople": 99,
+      "helped": 67,
+      "stalled": 50,
+      "refused": 26,
+      "other": 2
+    },
+    {
+      "day": "2026-11-23",
+      "customerMessages": 126,
+      "activePeople": 48,
+      "newPeople": 45,
+      "helped": 26,
+      "stalled": 35,
+      "refused": 58,
+      "other": 7
+    },
+    {
+      "day": "2026-11-24",
+      "customerMessages": 14,
+      "activePeople": 8,
+      "newPeople": 4,
+      "helped": 3,
+      "stalled": 3,
+      "refused": 8,
+      "other": 0
+    },
+    {
+      "day": "2026-11-25",
+      "customerMessages": 17,
+      "activePeople": 10,
+      "newPeople": 8,
+      "helped": 8,
+      "stalled": 5,
+      "refused": 3,
+      "other": 1
+    },
+    {
+      "day": "2026-11-26",
+      "customerMessages": 4,
+      "activePeople": 2,
+      "newPeople": 0,
+      "helped": 0,
+      "stalled": 3,
+      "refused": 1,
+      "other": 0
+    },
+    {
+      "day": "2026-11-27",
+      "customerMessages": 3,
+      "activePeople": 3,
+      "newPeople": 2,
+      "helped": 1,
+      "stalled": 1,
+      "refused": 1,
+      "other": 0
+    },
+    {
+      "day": "2026-11-28",
+      "customerMessages": 1,
+      "activePeople": 1,
+      "newPeople": 0,
+      "helped": 1,
+      "stalled": 0,
+      "refused": 0,
+      "other": 0
+    },
+    {
+      "day": "2026-11-29",
+      "customerMessages": 4,
+      "activePeople": 2,
+      "newPeople": 0,
+      "helped": 0,
+      "stalled": 3,
+      "refused": 1,
+      "other": 0
+    }
+  ],
+  "hours": [
+    {
+      "weekday": "Sun",
+      "hour": 0,
+      "messages": 3
+    },
+    {
+      "weekday": "Sun",
+      "hour": 1,
+      "messages": 0
+    },
+    {
+      "weekday": "Sun",
+      "hour": 2,
+      "messages": 1
+    },
+    {
+      "weekday": "Sun",
+      "hour": 3,
+      "messages": 0
+    },
+    {
+      "weekday": "Sun",
+      "hour": 4,
+      "messages": 0
+    },
+    {
+      "weekday": "Sun",
+      "hour": 5,
+      "messages": 2
+    },
+    {
+      "weekday": "Sun",
+      "hour": 6,
+      "messages": 10
+    },
+    {
+      "weekday": "Sun",
+      "hour": 7,
+      "messages": 7
+    },
+    {
+      "weekday": "Sun",
+      "hour": 8,
+      "messages": 2
+    },
+    {
+      "weekday": "Sun",
+      "hour": 9,
+      "messages": 12
+    },
+    {
+      "weekday": "Sun",
+      "hour": 10,
+      "messages": 5
+    },
+    {
+      "weekday": "Sun",
+      "hour": 11,
+      "messages": 12
+    },
+    {
+      "weekday": "Sun",
+      "hour": 12,
+      "messages": 11
+    },
+    {
+      "weekday": "Sun",
+      "hour": 13,
+      "messages": 11
+    },
+    {
+      "weekday": "Sun",
+      "hour": 14,
+      "messages": 1
+    },
+    {
+      "weekday": "Sun",
+      "hour": 15,
+      "messages": 3
+    },
+    {
+      "weekday": "Sun",
+      "hour": 16,
+      "messages": 8
+    },
+    {
+      "weekday": "Sun",
+      "hour": 17,
+      "messages": 10
+    },
+    {
+      "weekday": "Sun",
+      "hour": 18,
+      "messages": 15
+    },
+    {
+      "weekday": "Sun",
+      "hour": 19,
+      "messages": 7
+    },
+    {
+      "weekday": "Sun",
+      "hour": 20,
+      "messages": 14
+    },
+    {
+      "weekday": "Sun",
+      "hour": 21,
+      "messages": 17
+    },
+    {
+      "weekday": "Sun",
+      "hour": 22,
+      "messages": 5
+    },
+    {
+      "weekday": "Sun",
+      "hour": 23,
+      "messages": 11
+    },
+    {
+      "weekday": "Mon",
+      "hour": 0,
+      "messages": 3
+    },
+    {
+      "weekday": "Mon",
+      "hour": 1,
+      "messages": 1
+    },
+    {
+      "weekday": "Mon",
+      "hour": 2,
+      "messages": 0
+    },
+    {
+      "weekday": "Mon",
+      "hour": 3,
+      "messages": 7
+    },
+    {
+      "weekday": "Mon",
+      "hour": 4,
+      "messages": 0
+    },
+    {
+      "weekday": "Mon",
+      "hour": 5,
+      "messages": 0
+    },
+    {
+      "weekday": "Mon",
+      "hour": 6,
+      "messages": 15
+    },
+    {
+      "weekday": "Mon",
+      "hour": 7,
+      "messages": 15
+    },
+    {
+      "weekday": "Mon",
+      "hour": 8,
+      "messages": 7
+    },
+    {
+      "weekday": "Mon",
+      "hour": 9,
+      "messages": 9
+    },
+    {
+      "weekday": "Mon",
+      "hour": 10,
+      "messages": 21
+    },
+    {
+      "weekday": "Mon",
+      "hour": 11,
+      "messages": 5
+    },
+    {
+      "weekday": "Mon",
+      "hour": 12,
+      "messages": 16
+    },
+    {
+      "weekday": "Mon",
+      "hour": 13,
+      "messages": 6
+    },
+    {
+      "weekday": "Mon",
+      "hour": 14,
+      "messages": 3
+    },
+    {
+      "weekday": "Mon",
+      "hour": 15,
+      "messages": 18
+    },
+    {
+      "weekday": "Mon",
+      "hour": 16,
+      "messages": 1
+    },
+    {
+      "weekday": "Mon",
+      "hour": 17,
+      "messages": 5
+    },
+    {
+      "weekday": "Mon",
+      "hour": 18,
+      "messages": 9
+    },
+    {
+      "weekday": "Mon",
+      "hour": 19,
+      "messages": 5
+    },
+    {
+      "weekday": "Mon",
+      "hour": 20,
+      "messages": 0
+    },
+    {
+      "weekday": "Mon",
+      "hour": 21,
+      "messages": 0
+    },
+    {
+      "weekday": "Mon",
+      "hour": 22,
+      "messages": 5
+    },
+    {
+      "weekday": "Mon",
+      "hour": 23,
+      "messages": 8
+    },
+    {
+      "weekday": "Tue",
+      "hour": 0,
+      "messages": 0
+    },
+    {
+      "weekday": "Tue",
+      "hour": 1,
+      "messages": 0
+    },
+    {
+      "weekday": "Tue",
+      "hour": 2,
+      "messages": 0
+    },
+    {
+      "weekday": "Tue",
+      "hour": 3,
+      "messages": 0
+    },
+    {
+      "weekday": "Tue",
+      "hour": 4,
+      "messages": 0
+    },
+    {
+      "weekday": "Tue",
+      "hour": 5,
+      "messages": 0
+    },
+    {
+      "weekday": "Tue",
+      "hour": 6,
+      "messages": 0
+    },
+    {
+      "weekday": "Tue",
+      "hour": 7,
+      "messages": 0
+    },
+    {
+      "weekday": "Tue",
+      "hour": 8,
+      "messages": 4
+    },
+    {
+      "weekday": "Tue",
+      "hour": 9,
+      "messages": 5
+    },
+    {
+      "weekday": "Tue",
+      "hour": 10,
+      "messages": 5
+    },
+    {
+      "weekday": "Tue",
+      "hour": 11,
+      "messages": 0
+    },
+    {
+      "weekday": "Tue",
+      "hour": 12,
+      "messages": 0
+    },
+    {
+      "weekday": "Tue",
+      "hour": 13,
+      "messages": 2
+    },
+    {
+      "weekday": "Tue",
+      "hour": 14,
+      "messages": 0
+    },
+    {
+      "weekday": "Tue",
+      "hour": 15,
+      "messages": 2
+    },
+    {
+      "weekday": "Tue",
+      "hour": 16,
+      "messages": 5
+    },
+    {
+      "weekday": "Tue",
+      "hour": 17,
+      "messages": 1
+    },
+    {
+      "weekday": "Tue",
+      "hour": 18,
+      "messages": 1
+    },
+    {
+      "weekday": "Tue",
+      "hour": 19,
+      "messages": 1
+    },
+    {
+      "weekday": "Tue",
+      "hour": 20,
+      "messages": 1
+    },
+    {
+      "weekday": "Tue",
+      "hour": 21,
+      "messages": 4
+    },
+    {
+      "weekday": "Tue",
+      "hour": 22,
+      "messages": 2
+    },
+    {
+      "weekday": "Tue",
+      "hour": 23,
+      "messages": 0
+    },
+    {
+      "weekday": "Wed",
+      "hour": 0,
+      "messages": 2
+    },
+    {
+      "weekday": "Wed",
+      "hour": 1,
+      "messages": 0
+    },
+    {
+      "weekday": "Wed",
+      "hour": 2,
+      "messages": 1
+    },
+    {
+      "weekday": "Wed",
+      "hour": 3,
+      "messages": 0
+    },
+    {
+      "weekday": "Wed",
+      "hour": 4,
+      "messages": 0
+    },
+    {
+      "weekday": "Wed",
+      "hour": 5,
+      "messages": 1
+    },
+    {
+      "weekday": "Wed",
+      "hour": 6,
+      "messages": 2
+    },
+    {
+      "weekday": "Wed",
+      "hour": 7,
+      "messages": 0
+    },
+    {
+      "weekday": "Wed",
+      "hour": 8,
+      "messages": 0
+    },
+    {
+      "weekday": "Wed",
+      "hour": 9,
+      "messages": 1
+    },
+    {
+      "weekday": "Wed",
+      "hour": 10,
+      "messages": 0
+    },
+    {
+      "weekday": "Wed",
+      "hour": 11,
+      "messages": 6
+    },
+    {
+      "weekday": "Wed",
+      "hour": 12,
+      "messages": 0
+    },
+    {
+      "weekday": "Wed",
+      "hour": 13,
+      "messages": 0
+    },
+    {
+      "weekday": "Wed",
+      "hour": 14,
+      "messages": 2
+    },
+    {
+      "weekday": "Wed",
+      "hour": 15,
+      "messages": 4
+    },
+    {
+      "weekday": "Wed",
+      "hour": 16,
+      "messages": 0
+    },
+    {
+      "weekday": "Wed",
+      "hour": 17,
+      "messages": 0
+    },
+    {
+      "weekday": "Wed",
+      "hour": 18,
+      "messages": 0
+    },
+    {
+      "weekday": "Wed",
+      "hour": 19,
+      "messages": 0
+    },
+    {
+      "weekday": "Wed",
+      "hour": 20,
+      "messages": 8
+    },
+    {
+      "weekday": "Wed",
+      "hour": 21,
+      "messages": 3
+    },
+    {
+      "weekday": "Wed",
+      "hour": 22,
+      "messages": 0
+    },
+    {
+      "weekday": "Wed",
+      "hour": 23,
+      "messages": 0
+    },
+    {
+      "weekday": "Thu",
+      "hour": 0,
+      "messages": 0
+    },
+    {
+      "weekday": "Thu",
+      "hour": 1,
+      "messages": 0
+    },
+    {
+      "weekday": "Thu",
+      "hour": 2,
+      "messages": 0
+    },
+    {
+      "weekday": "Thu",
+      "hour": 3,
+      "messages": 0
+    },
+    {
+      "weekday": "Thu",
+      "hour": 4,
+      "messages": 0
+    },
+    {
+      "weekday": "Thu",
+      "hour": 5,
+      "messages": 0
+    },
+    {
+      "weekday": "Thu",
+      "hour": 6,
+      "messages": 0
+    },
+    {
+      "weekday": "Thu",
+      "hour": 7,
+      "messages": 0
+    },
+    {
+      "weekday": "Thu",
+      "hour": 8,
+      "messages": 0
+    },
+    {
+      "weekday": "Thu",
+      "hour": 9,
+      "messages": 2
+    },
+    {
+      "weekday": "Thu",
+      "hour": 10,
+      "messages": 0
+    },
+    {
+      "weekday": "Thu",
+      "hour": 11,
+      "messages": 0
+    },
+    {
+      "weekday": "Thu",
+      "hour": 12,
+      "messages": 1
+    },
+    {
+      "weekday": "Thu",
+      "hour": 13,
+      "messages": 1
+    },
+    {
+      "weekday": "Thu",
+      "hour": 14,
+      "messages": 0
+    },
+    {
+      "weekday": "Thu",
+      "hour": 15,
+      "messages": 0
+    },
+    {
+      "weekday": "Thu",
+      "hour": 16,
+      "messages": 3
+    },
+    {
+      "weekday": "Thu",
+      "hour": 17,
+      "messages": 0
+    },
+    {
+      "weekday": "Thu",
+      "hour": 18,
+      "messages": 0
+    },
+    {
+      "weekday": "Thu",
+      "hour": 19,
+      "messages": 0
+    },
+    {
+      "weekday": "Thu",
+      "hour": 20,
+      "messages": 3
+    },
+    {
+      "weekday": "Thu",
+      "hour": 21,
+      "messages": 1
+    },
+    {
+      "weekday": "Thu",
+      "hour": 22,
+      "messages": 0
+    },
+    {
+      "weekday": "Thu",
+      "hour": 23,
+      "messages": 0
+    },
+    {
+      "weekday": "Fri",
+      "hour": 0,
+      "messages": 1
+    },
+    {
+      "weekday": "Fri",
+      "hour": 1,
+      "messages": 0
+    },
+    {
+      "weekday": "Fri",
+      "hour": 2,
+      "messages": 0
+    },
+    {
+      "weekday": "Fri",
+      "hour": 3,
+      "messages": 0
+    },
+    {
+      "weekday": "Fri",
+      "hour": 4,
+      "messages": 1
+    },
+    {
+      "weekday": "Fri",
+      "hour": 5,
+      "messages": 1
+    },
+    {
+      "weekday": "Fri",
+      "hour": 6,
+      "messages": 0
+    },
+    {
+      "weekday": "Fri",
+      "hour": 7,
+      "messages": 0
+    },
+    {
+      "weekday": "Fri",
+      "hour": 8,
+      "messages": 0
+    },
+    {
+      "weekday": "Fri",
+      "hour": 9,
+      "messages": 0
+    },
+    {
+      "weekday": "Fri",
+      "hour": 10,
+      "messages": 4
+    },
+    {
+      "weekday": "Fri",
+      "hour": 11,
+      "messages": 0
+    },
+    {
+      "weekday": "Fri",
+      "hour": 12,
+      "messages": 1
+    },
+    {
+      "weekday": "Fri",
+      "hour": 13,
+      "messages": 7
+    },
+    {
+      "weekday": "Fri",
+      "hour": 14,
+      "messages": 1
+    },
+    {
+      "weekday": "Fri",
+      "hour": 15,
+      "messages": 10
+    },
+    {
+      "weekday": "Fri",
+      "hour": 16,
+      "messages": 4
+    },
+    {
+      "weekday": "Fri",
+      "hour": 17,
+      "messages": 16
+    },
+    {
+      "weekday": "Fri",
+      "hour": 18,
+      "messages": 22
+    },
+    {
+      "weekday": "Fri",
+      "hour": 19,
+      "messages": 5
+    },
+    {
+      "weekday": "Fri",
+      "hour": 20,
+      "messages": 16
+    },
+    {
+      "weekday": "Fri",
+      "hour": 21,
+      "messages": 8
+    },
+    {
+      "weekday": "Fri",
+      "hour": 22,
+      "messages": 14
+    },
+    {
+      "weekday": "Fri",
+      "hour": 23,
+      "messages": 11
+    },
+    {
+      "weekday": "Sat",
+      "hour": 0,
+      "messages": 1
+    },
+    {
+      "weekday": "Sat",
+      "hour": 1,
+      "messages": 2
+    },
+    {
+      "weekday": "Sat",
+      "hour": 2,
+      "messages": 3
+    },
+    {
+      "weekday": "Sat",
+      "hour": 3,
+      "messages": 0
+    },
+    {
+      "weekday": "Sat",
+      "hour": 4,
+      "messages": 6
+    },
+    {
+      "weekday": "Sat",
+      "hour": 5,
+      "messages": 7
+    },
+    {
+      "weekday": "Sat",
+      "hour": 6,
+      "messages": 3
+    },
+    {
+      "weekday": "Sat",
+      "hour": 7,
+      "messages": 7
+    },
+    {
+      "weekday": "Sat",
+      "hour": 8,
+      "messages": 10
+    },
+    {
+      "weekday": "Sat",
+      "hour": 9,
+      "messages": 12
+    },
+    {
+      "weekday": "Sat",
+      "hour": 10,
+      "messages": 16
+    },
+    {
+      "weekday": "Sat",
+      "hour": 11,
+      "messages": 21
+    },
+    {
+      "weekday": "Sat",
+      "hour": 12,
+      "messages": 6
+    },
+    {
+      "weekday": "Sat",
+      "hour": 13,
+      "messages": 8
+    },
+    {
+      "weekday": "Sat",
+      "hour": 14,
+      "messages": 7
+    },
+    {
+      "weekday": "Sat",
+      "hour": 15,
+      "messages": 2
+    },
+    {
+      "weekday": "Sat",
+      "hour": 16,
+      "messages": 24
+    },
+    {
+      "weekday": "Sat",
+      "hour": 17,
+      "messages": 7
+    },
+    {
+      "weekday": "Sat",
+      "hour": 18,
+      "messages": 8
+    },
+    {
+      "weekday": "Sat",
+      "hour": 19,
+      "messages": 11
+    },
+    {
+      "weekday": "Sat",
+      "hour": 20,
+      "messages": 3
+    },
+    {
+      "weekday": "Sat",
+      "hour": 21,
+      "messages": 5
+    },
+    {
+      "weekday": "Sat",
+      "hour": 22,
+      "messages": 15
+    },
+    {
+      "weekday": "Sat",
+      "hour": 23,
+      "messages": 4
+    }
+  ],
+  "delivery": [
+    {
+      "kind": "Replies",
+      "sent": 684,
+      "read": 596,
+      "deliveredUnread": 81,
+      "notDelivered": 7
+    },
+    {
+      "kind": "Check-ins",
+      "sent": 118,
+      "read": 80,
+      "deliveredUnread": 28,
+      "notDelivered": 10
+    },
+    {
+      "kind": "Daily news",
+      "sent": 103,
+      "read": 77,
+      "deliveredUnread": 20,
+      "notDelivered": 6
+    },
+    {
+      "kind": "Replies from the team",
+      "sent": 29,
+      "read": 20,
+      "deliveredUnread": 5,
+      "notDelivered": 4
+    },
+    {
+      "kind": "Tips",
+      "sent": 26,
+      "read": 21,
+      "deliveredUnread": 4,
+      "notDelivered": 1
+    },
+    {
+      "kind": "Reminders",
+      "sent": 13,
+      "read": 13,
+      "deliveredUnread": 0,
+      "notDelivered": 0
+    }
+  ],
+  "links": [
+    {
+      "feature": "daily news",
+      "sent": 313,
+      "opened": 2,
+      "opens": 3
+    },
+    {
+      "feature": "web search",
+      "sent": 109,
+      "opened": 6,
+      "opens": 6
+    },
+    {
+      "feature": "news on request",
+      "sent": 10,
+      "opened": 0,
+      "opens": 0
+    }
+  ],
+  "issues": [
+    {
+      "id": "scheme-stall",
+      "title": "Scheme ad starters rarely reach a scheme",
+      "severity": "high",
+      "status": "open",
+      "messages": 99,
+      "people": 66,
+      "when": "11-21 to 11-25",
+      "what": "74 conversations began from a scheme ad. 67 ended without a scheme or an answer. 25 people sent \"Hi! My business is:\" with nothing after the colon.",
+      "fix": "Put buttons with common business kinds under \"What's your business?\", accept a voice reply, and change the ad text so it does not end at a colon."
+    },
+    {
+      "id": "voice",
+      "title": "Voice notes and photos get turned away",
+      "severity": "high",
+      "status": "open",
+      "messages": 96,
+      "people": 50,
+      "when": "10-30 to 11-29",
+      "what": "Voice notes, photos and videos get \"I can only read text messages\". 49 of them were sent right after the bot asked a question, often \"What's your business, in a line or two?\".",
+      "fix": "Transcribe voice notes (Gemini takes audio) and treat the text as a typed message. At least, ask for one line of text in the same reply."
+    },
+    {
+      "id": "language",
+      "title": "Hindi and Hinglish get \"English only\"",
+      "severity": "high",
+      "status": "open",
+      "messages": 50,
+      "people": 25,
+      "when": "11-13 to 11-26",
+      "what": "Messages in Hindi, Hinglish or other languages get \"Sorry, I can only understand English for now\". Many were real requests.",
+      "fix": "Answer in the language the customer wrote in, at least Hindi and Hinglish. The router can classify them already."
+    },
+    {
+      "id": "flood",
+      "title": "Bursts of messages each get a reply",
+      "severity": "medium",
+      "status": "open",
+      "messages": 100,
+      "people": 15,
+      "when": "10-30 to 11-25",
+      "what": "People sending 5 or more messages within 2 minutes get a reply to each. 5 replies failed because WhatsApp blocked too many messages to one person (META_131056).",
+      "fix": "Group messages that arrive within a few seconds and answer once, and limit replies per person per minute."
+    },
+    {
+      "id": "gold",
+      "title": "Gold price is given in US dollars per troy ounce",
+      "severity": "medium",
+      "status": "open",
+      "messages": 56,
+      "people": 55,
+      "when": "11-21 to 11-25",
+      "what": "\"Gold price today\" is a top ad, and answers quote Kitco in USD per troy ounce, which isn't useful in India.",
+      "fix": "For India, answer in ₹ per 10 g (24K and 22K) from an Indian source such as IBJA, with the date."
+    },
+    {
+      "id": "greeting",
+      "title": "Greetings like \"Hii\" get no menu",
+      "severity": "medium",
+      "status": "open",
+      "messages": 8,
+      "people": 7,
+      "when": "11-20 to 11-26",
+      "what": "A greeting gets the three buttons (Business help, Set reminder, Search web) only when it is spelled exactly, such as \"Hi\" or \"Hey\". \"Hii\", \"Hiiiii👋\" and similar go to the router, which replies in plain text with no buttons.",
+      "fix": "Let the greeting pattern take repeated letters (hii, heyyy, hellooo) and common spellings such as hlo, hie, hlw and namaste. Done in the code, waiting for review and deploy."
+    },
+    {
+      "id": "dup-news",
+      "title": "Duplicate daily news subscriptions",
+      "severity": "medium",
+      "status": "open",
+      "messages": 6,
+      "people": 3,
+      "when": "11-21 to 11-23",
+      "what": "3 people have the same daily news subscription twice, so they get each day's news twice.",
+      "fix": "Refuse a second subscription with the same topic and time, and remove the existing duplicates."
+    },
+    {
+      "id": "errors",
+      "title": "Router errors: \"Sorry, I couldn't work that out\"",
+      "severity": "medium",
+      "status": "open",
+      "messages": 2,
+      "people": 2,
+      "when": "11-20 to 11-21",
+      "what": "The router failed to read the message and the customer was asked to send it again. Worker logs are not kept, so the cause is unknown.",
+      "fix": "Turn on Workers observability and record why the router failed in the event row."
+    },
+    {
+      "id": "cant",
+      "title": "Requests LegitBot says it can't do",
+      "severity": "low",
+      "status": "open",
+      "messages": 19,
+      "people": 11,
+      "when": "10-30 to 11-24",
+      "what": "Social media links, map directions and similar requests get \"I can't\". These show demand the bot doesn't cover.",
+      "fix": "Offer the nearest thing it can do in the same reply, such as a web search on the link's topic."
+    },
+    {
+      "id": "identity",
+      "title": "Replies call LegitBot a general-purpose assistant",
+      "severity": "medium",
+      "status": "fixed",
+      "messages": 299,
+      "people": 289,
+      "when": "10-30 to 11-25",
+      "what": "Replies and the first-message footer described LegitBot as a general-purpose or personal assistant for everyday questions. Last seen 2026-11-25 02:12 IST.",
+      "fix": "Fixed: the new wording went live 2026-11-25 04:03 IST (commit 83ed4c4) and no reply has used the old wording since."
+    }
+  ]
+}
