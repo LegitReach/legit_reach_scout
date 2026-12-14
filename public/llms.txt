@@ -1,0 +1,27 @@
+# LegitReach
+
+> LegitReach makes LegitBot, the zero-setup AI agent on WhatsApp. AI agents are here, but most people will never set one up. Say hi to LegitBot on WhatsApp and get reminders in plain words, daily news on schedule and answers to anything. No app, no setup.
+
+LegitBot is built for non-techies. There is nothing to install or configure: you message it on WhatsApp like you would message a person.
+
+## What LegitBot does
+
+- Reminders in plain words: tell it what to remember and when, the way you would say it.
+- Daily news on schedule: get the news you care about at the time you choose.
+- Answers to anything: ask questions and get replies right in WhatsApp.
+
+## Get started
+
+- [Say hi on WhatsApp](https://wa.me/917276883594?text=Hi): opens a chat with LegitBot with "Hi" already typed.
+- [Homepage](https://www.legitreach.com/)
+
+## For businesses
+
+LegitReach works with training institutes and teams whose customers live on WhatsApp.
+
+- [Talk to us](mailto:manthan@legitreach.com?subject=LegitReach%20for%20business)
+
+## More
+
+- [Traction](https://www.legitreach.com/traction): how people use LegitBot on WhatsApp, what they ask for, where they drop off, and what we are fixing.
+- [Legal](https://www.legitreach.com/legitbot/legal)
