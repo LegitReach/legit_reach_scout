@@ -14,25 +14,38 @@ const outfit = Outfit({
   display: "swap",
 });
 
+const SITE_TITLE = "LegitReach | Zero-setup AI agent on WhatsApp";
+const SITE_DESCRIPTION =
+  "LegitBot is a zero-setup AI agent on WhatsApp for non-techies. Say hi to get reminders, daily news and answers. No app, no setup.";
+const OG_IMAGE = {
+  url: "/og-legitbot-whatsapp.png",
+  width: 1200,
+  height: 630,
+  alt: "LegitReach: the zero-setup AI agent, right on WhatsApp.",
+};
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://legitreach.com"),
+  metadataBase: new URL("https://www.legitreach.com"),
   title: {
-    default: "LegitReach | Human-approved AI products",
+    default: SITE_TITLE,
     template: "%s | LegitReach",
   },
-  description: "LegitReach builds human-approved AI products for community operations and the global space industry.",
+  description: SITE_DESCRIPTION,
+  applicationName: "LegitReach",
   openGraph: {
-    title: "LegitReach | Human-approved AI products",
-    description: "Community operations and space-industry intelligence, with people in control.",
-    images: ["/og-image.png"],
-    url: "/",
+    siteName: "LegitReach",
+    locale: "en_US",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    images: [OG_IMAGE],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "LegitReach | Human-approved AI products",
-    description: "Community operations and space-industry intelligence, with people in control.",
-    images: ["/og-image.png"],
+    site: "@get_LegitReach",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    images: [OG_IMAGE],
   },
   icons: {
     icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
