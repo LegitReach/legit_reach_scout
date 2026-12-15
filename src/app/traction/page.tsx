@@ -3,10 +3,28 @@ import Link from "next/link";
 import data from "./data.json";
 import styles from "./traction.module.css";
 
+const TRACTION_TITLE = "LegitBot Traction | LegitReach";
+const TRACTION_DESCRIPTION =
+  "How people use LegitBot on WhatsApp: conversations, what they ask for, where they drop off, and what we are fixing.";
+
 export const metadata: Metadata = {
   title: "LegitBot Traction",
-  description: "How people use LegitBot on WhatsApp: conversations, what they ask for, where they drop off, and what we are fixing.",
+  description: TRACTION_DESCRIPTION,
   alternates: { canonical: "/traction" },
+  openGraph: {
+    title: TRACTION_TITLE,
+    description: TRACTION_DESCRIPTION,
+    siteName: "LegitReach",
+    images: [{ url: "/og-legitbot-whatsapp.png", width: 1200, height: 630, alt: "LegitReach: the zero-setup AI agent, right on WhatsApp." }],
+    url: "/traction",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TRACTION_TITLE,
+    description: TRACTION_DESCRIPTION,
+    images: ["/og-legitbot-whatsapp.png"],
+  },
 };
 
 type Daily = (typeof data.daily)[number];
